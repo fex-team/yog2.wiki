@@ -1,1 +1,1 @@
-Welcome to the yog2 wiki!
+# Yog2 解决方案

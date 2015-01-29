@@ -22,7 +22,7 @@
         - [中间件管理](doc-rd-midware)
         - [百度内部服务](doc-rd-baidu)
         - [执行器](doc-rd-action)
-        - [自动路由](doc-rd-router)
+        - [自动路由](doc-rd-routers)
     - [前端功能](doc-fe)
         - [require](doc-fe-require)
         - [widget](doc-fe-widget)

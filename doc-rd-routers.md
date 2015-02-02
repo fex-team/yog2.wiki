@@ -31,7 +31,7 @@ rootRouter是用于管理Yog2项目的根路由，根路由可以请求发往App
 
 ```javascript
 router.use('/custom', yog.dispatcher.router('home'))
-// http://www.example.com/custom => app/home/index/index.js
+// http://www.example.com/custom => app/home/action/index.js
 ```
 
 你可以直接建立一个特殊的URL

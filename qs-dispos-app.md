@@ -7,3 +7,5 @@ cd home
 yog2 release -d ../yog #将home app发布至同级的yog目录中
 cd ..
 ```
+
+App的发布实际上就是一个拆分的过程，这将在下面讲解。

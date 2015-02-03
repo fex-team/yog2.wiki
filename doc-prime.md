@@ -23,7 +23,7 @@ Yog2 App的目录规范可以结合 [创建一个Yog2 App](https://github.com/fe
 
 #### App部署
 
-通过yog2工具，你可以方便的将App部署至Yog2项目中
+通过yog2工具，你可以方便的将App部署至Yog2项目中(请事先初始化项目)
 
 ```bash
 # project目录
@@ -33,4 +33,16 @@ yog2 release -d ../yog #将home app发布至同级的yog目录中
 cd ..
 ```
 
-与FIS的编译和部署语法完全一致，你甚至可以部署到远程测试机上而不是本机上使用，更多用法可以参考[FIS文档](http://fis.baidu.com/docs/api/fis-conf.html#deploy)
+#### 图解App的拆分
+
+App部署完毕后，请进入项目下的yog（后端环境）目录，对比该目录前后变化，会发现有如下四处变化：
+
+* ![yog/app](./img/yog-app.png)
+* ![yog/static](./img/yog-static.png)
+* ![yog/view](./img/yog-view.png)
+* ![yog/conf](./img/yog-conf.png)
+* ![brainwash](./img/brainwash.png)
+
+综合上图，可以明显看到，App的整个目录结构被分别导出到了yog目录的app、static、views下的'home'目录中（*此例中的app初始化时命名为'home'*）。而在conf目录中，则出现了一个熟悉的文件map.json（此例中为'home-map.json'）, 如果不熟悉，建议移步[此处](http://fis.baidu.com/docs/more/fis-standard.html#依赖声明)，在使用Yog2之前，非常建议您事先对FIS工具有所熟悉。
+
+Yog2的编译和部署与FIS的编译和部署语法完全一致，你甚至可以部署到远程测试机上而不是本机上使用，更多用法可以参考[FIS文档](http://fis.baidu.com/docs/api/fis-conf.html#deploy)

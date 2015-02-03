@@ -45,7 +45,7 @@ App部署完毕后，请进入项目下的yog（后端环境）目录，对比�
 
 ![yog/conf](https://raw.githubusercontent.com/leeethe/fis-doc/quest/static/img-yog2/yog-conf.png)
 
-![brainwash](https://raw.githubusercontent.com/leeethe/fis-doc/quest/static/img-yog2/yog-view.png)
+![brainwash](https://raw.githubusercontent.com/leeethe/fis-doc/quest/static/img-yog2/brainwash.png)
 
 综合上图，可以明显看到，App的整个目录结构被分别导出到了yog目录的app、static、views下的'home'目录中（*此例中的app初始化时命名为'home'*）。而在conf目录中，则出现了一个熟悉的文件map.json（此例中为'home-map.json'）, 如果不熟悉，建议移步[此处](http://fis.baidu.com/docs/more/fis-standard.html#依赖声明)，在使用Yog2之前，非常建议您事先对FIS工具有所熟悉。
 

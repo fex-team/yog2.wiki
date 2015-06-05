@@ -49,7 +49,7 @@ module.exports.post = function (req, res, next) {
 
 var yog = require('yog2-kernel');
 
-module.export.get = function (id) {
+module.exports.get = function (id) {
     return yog.ral('BACKEND', {
         path: '/api/user',
         method: 'GET',
@@ -59,7 +59,7 @@ module.export.get = function (id) {
     });
 };
 
-module.export.save = function (user) {
+module.exports.save = function (user) {
     return yog.ral('BACKEND', {
         path: '/api/user',
         method: 'POST',

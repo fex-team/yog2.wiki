@@ -50,7 +50,7 @@ module.exports.post = function (req, res, next) {
 var yog = require('yog2-kernel');
 
 module.exports.get = function (id) {
-    return yog.ral('BACKEND', {
+    return yog.ral('BACKEND', {    //promise请使用yog.ralPromise
         path: '/api/user',
         method: 'GET',
         data: {
@@ -58,6 +58,8 @@ module.exports.get = function (id) {
         }
     });
 };
+
+
 
 module.exports.save = function (user) {
     return yog.ral('BACKEND', {

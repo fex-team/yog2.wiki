@@ -92,7 +92,7 @@ module.exports = {
 }
 ```
 
-> 要如示例中Promise的形式使用 yog.ral ，需要安装插件 [yog2-plugin-ral-promise](https://github.com/hefangshi/yog2-plugin-ral-promise)
+> 要如示例中Promise的形式使用 yog.ral ，请使用yog.ralPromise
 
 ## 模板引擎
 
